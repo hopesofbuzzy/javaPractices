@@ -2,7 +2,7 @@ package practice6;
 
 import java.util.Objects;
 
-public class KinematicEnergyFormula implements Formula {
+public class KinematicEnergyFormula extends ComparableFormula {
     private final double mass;
     private final double velocity;
 

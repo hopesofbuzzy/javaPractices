@@ -2,7 +2,7 @@ package practice6;
 
 import java.util.Objects;
 
-public class AccelerationFormula implements Formula {
+public class AccelerationFormula extends ComparableFormula {
     private final double mass;
     private final double force;
 
