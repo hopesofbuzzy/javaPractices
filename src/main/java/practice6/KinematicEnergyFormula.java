@@ -31,7 +31,7 @@ public class KinematicEnergyFormula implements Formula {
 
     @Override
     public String toString() {
-        return "(<mass> * <velocity>^2) / 2 = (" + mass + " * " + velocity + "^2) / 2";
+        return "(<mass> * <velocity>^2) / 2 = (" + mass + " * " + velocity + "^2) / 2" + " = " + calculate();
     }
 
     @Override

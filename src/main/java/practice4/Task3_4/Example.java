@@ -1,6 +1,6 @@
 package practice4.Task3_4;
 
-
+// РЕАЛИЗОВАТЬ МАССИВЫ В АРХИТЕКТУРЕ!
 public class Example {
     void main() {
         Formula[] formulas = new Formula[2];

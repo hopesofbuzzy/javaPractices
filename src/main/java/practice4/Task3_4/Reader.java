@@ -19,6 +19,23 @@ public class Reader {
         }
     }
 
+    public static int[] readMultipleInts() {
+        while (true) {
+            try {
+                System.out.print("<Выбор -> ");
+                String[] nums = scanner.nextLine().split(" ");
+                int[] result = new int[nums.length];
+                for (int i = 0; i < nums.length; i++) {
+                    result[i] = Integer.parseInt(nums[i]);
+                }
+                System.out.println();
+                return result;
+            } catch (Exception e) {
+                System.out.println("Ошибка: ведите целые числа через пробел!\n");
+            }
+        }
+    }
+
     public static double[] readMultipleDoubles(int n) {
         System.out.printf("Введите n=%d вещественных чисел через пробел: \n", n);
         if (scanner.hasNextLine()) {

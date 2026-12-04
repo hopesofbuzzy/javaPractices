@@ -48,8 +48,8 @@ public class Task5 {
         System.out.println("Введите массу m");
         mass = readDouble();
 
-        if (mass == 0.0) {
-            System.out.println("Ошибка валидации: масса равна нулю.");
+        if (mass <= 0.0) {
+            System.out.println("Ошибка валидации: масса должна быть положительной.");
             return;
         }
 

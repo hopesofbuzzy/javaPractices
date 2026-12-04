@@ -8,10 +8,12 @@ public class Task2 {
         int n = scanner.nextInt();
         double result = 0;
         double literal = 1.1;
+        int flag = 1;
         for (int i = 0; i < n; i++) {
-            result += literal * Math.pow(-1, i);
+            result += literal * flag;
+            flag *= -1;
             literal = literal + 0.1;
-            System.out.println(result);
         }
+        System.out.println(result);
     }
 }

@@ -1,6 +1,8 @@
 package practice4.Task3_4;
 
 
+import java.util.ArrayList;
+
 public class Main {
     public static void main() {
         boolean running = true;
@@ -37,13 +39,18 @@ public class Main {
     }
 
     private static void calculate() {
-        double force, mass;
-        System.out.println("Сила f и масса m.");
-        double[] nums = Reader.readMultipleDoubles(2);
+        double force, mass, velocity;
+        System.out.println("Сила f, масса m и скорость v.");
+        double[] nums = Reader.readMultipleDoubles(3);
         force = nums[0];
         mass = nums[1];
+        velocity = nums[2];
 
-        Formula accel = new AccelerationFormula(force, mass);
-        System.out.printf("Ускорение: %f%n\n", accel.calculate());
+        ArrayList<Formula> formulas = new ArrayList<>();
+        formulas.add(new AccelerationFormula(mass, force));
+        formulas.add(new KinematicEnergyFormula(mass, velocity));
+        for (Formula exp : formulas) {
+            System.out.println(exp + " = " + exp.calculate());
+        }
     }
 }

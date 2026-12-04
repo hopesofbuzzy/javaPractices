@@ -31,7 +31,7 @@ public class AccelerationFormula implements Formula {
 
     @Override
     public String toString() {
-        return "<force> / <mass> = " + force + " / " + mass;
+        return "<force> / <mass> = " + force + " / " + mass + " = " + calculate();
     }
 
     @Override
