@@ -10,14 +10,16 @@ import java.nio.file.Path;
 public class JsonExample {
     static void main() throws IOException {
         writeJSON();
-        readJSON();
+        // readJSON();
 
     }
 
     static void writeJSON() throws IOException {
         ObjectMapper mapper = new ObjectMapper();
-        Task task = new Task("me", "surname1");
-        mapper.writer().writeValue(
+        Task[] task = new Task[] {
+                new Task("me", "surname1")
+        };
+        mapper.writeValue(
                 new File("flower.json"),
                 task
         );
